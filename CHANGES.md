@@ -1,4 +1,4 @@
-# Changes in 0.2.2-RC
+# Changes in 0.2.2
 
 -   Upgrade crypto dependencies to 0.11.0
 
