@@ -1,5 +1,9 @@
 # Changes in 0.2.2-RC
 
+-   Upgrade crypto dependencies to 0.11.0
+
+-   Update dependencies
+
 # Changes in 0.2.1
 
 -   Make sure to only work with regular files
